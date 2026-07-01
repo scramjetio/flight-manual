@@ -12,20 +12,20 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout FlightManual
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           path: flight-manual
           token: ${{ secrets.PAT_TOKEN || secrets.GITHUB_TOKEN }}
 
       - name: Checkout Scramjet Source
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           repository: scramjetio/scram-jet
           path: scram-jet
           token: ${{ secrets.PAT_TOKEN || secrets.GITHUB_TOKEN }}
           
       - name: Checkout UberMesh Source
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           repository: scramjetio/ubermesh
           path: ubermesh
